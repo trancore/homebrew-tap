@@ -1,8 +1,8 @@
 class Figfig < Formula
   desc "Local autocomplete and inline suggestions for your existing terminal"
   homepage "https://github.com/trancore/figfig"
-  url "https://github.com/trancore/figfig/releases/download/v0.0.1/figfig-0.0.1-source.tar.gz"
-  sha256 "b9354739cca05f0d008533e967fdac35c47b70674cbdee63c19a509bd49db863"
+  url "https://github.com/trancore/figfig/releases/download/v0.0.2/figfig-0.0.2-source.tar.gz"
+  sha256 "3f4ea30e439d7f0ff61362232f94d8725a939a980da74a1549e424f11904b0b8"
   license "MIT"
 
   depends_on "node" => :build
@@ -28,11 +28,15 @@ class Figfig < Formula
         figfig setup
       Allow terminal cursor positioning once:
         figfig permissions
+      Enable figfig in System Settings under Accessibility and wait for the command to finish.
+      Verify access:
+        figfig doctor
+      If Accessibility still shows false after you enable figfig, restart the helper:
+        figfig stop && figfig start
       Open a new terminal. The popup helper starts automatically in the background.
       Configure suggestions from the command line:
         figfig config
 
-      Enable figfig in System Settings > Privacy & Security > Accessibility.
       The private popup helper is built locally with an ad-hoc signature. It is not notarized.
       After upgrades, macOS may ask you to grant Accessibility again.
     EOS
