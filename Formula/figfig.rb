@@ -1,8 +1,8 @@
 class Figfig < Formula
   desc "Local autocomplete and inline suggestions for your existing terminal"
   homepage "https://github.com/trancore/figfig"
-  url "https://github.com/trancore/figfig/releases/download/v0.0.2/figfig-0.0.2-source.tar.gz"
-  sha256 "3f4ea30e439d7f0ff61362232f94d8725a939a980da74a1549e424f11904b0b8"
+  url "https://github.com/trancore/figfig/releases/download/v0.0.3/figfig-0.0.3-source.tar.gz"
+  sha256 "4862fa9f732f61bea64ebd89cbf4dded02f785c867fad1704d1995e3b5aa2487"
   license "MIT"
 
   depends_on "node" => :build
